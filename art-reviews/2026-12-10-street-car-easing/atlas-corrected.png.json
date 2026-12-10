@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-street-car-easing/atlas-source.png",
+    "width": 1500,
+    "height": 1200,
+    "sha256": "c8cafd19f26f702a33ecf86b67a65c112a03dd70155ed4e25b60b2d06cd326e2"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-street-car-easing/atlas-corrected.png",
+    "width": 1500,
+    "height": 1200,
+    "sha256": "227af99b1404c63359ab1f12687c534219a5680b62dafa2d75d2c7bea15ec30f"
+  },
+  "grid": {
+    "cellSize": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 1
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-street-car-easing-motion/landscape-road-source.png",
+    "width": 180,
+    "height": 2376,
+    "sha256": "5cdc3db8a6718fbec72757668f86dd1d38930364fb36e44fbdb3184013373620"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-street-car-easing-motion/landscape-road-corrected.png",
+    "width": 180,
+    "height": 2376,
+    "sha256": "5cdc3db8a6718fbec72757668f86dd1d38930364fb36e44fbdb3184013373620"
+  },
+  "grid": {
+    "cellSize": 2,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 2
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-street-car-easing/tall-source.png",
+    "width": 780,
+    "height": 2050,
+    "sha256": "32641df7ec88f33aea8942e74720f3a350599691d7b644923ba3a1e76387ad67"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-street-car-easing/tall-corrected.png",
+    "width": 780,
+    "height": 2050,
+    "sha256": "43d4afd56407502edc7fb928a5c219d49acd390b81a8b814d6d34b6e2a3bf5db"
+  },
+  "grid": {
+    "cellSize": 2,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 2
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

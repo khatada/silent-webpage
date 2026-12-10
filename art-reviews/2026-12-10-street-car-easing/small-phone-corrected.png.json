@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-street-car-easing/small-phone-source.png",
+    "width": 640,
+    "height": 1136,
+    "sha256": "9d194dd812f20a742a90a24bf5d23f24c5f7e1c1c184896f2f2e1bd9341d488c"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-street-car-easing/small-phone-corrected.png",
+    "width": 640,
+    "height": 1136,
+    "sha256": "dab763bba9123a033b9656da1a7e327be6305389491ac2cbab775eee65791f0a"
+  },
+  "grid": {
+    "cellSize": 2,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 2
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

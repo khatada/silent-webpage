@@ -1,3 +1,4 @@
+import { parseArgs } from 'node:util';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import { chromium } from '@playwright/test';
@@ -8,10 +9,11 @@ import { streetCarScenes } from '../src/image-street-car';
 import { streetCarTiming } from '../src/street-car-timing';
 import { artSourceHash } from './art-source-hash';
 
-const output = 'art-reviews/2026-11-10-street-car-frequency';
+const { values } = parseArgs({ options: { output: { type: 'string' } } });
+const output = values.output || 'art-reviews/2026-11-10-street-car-frequency';
 await mkdir(output, { recursive: false });
 const sourceSha256 = await artSourceHash();
-const times = [0, 2, 4, 6, 10.5, 16.5, 20];
+const times = [0, 2, 4, 6, 7, 8, 9, 10, 10.5, 16.5, 20];
 const boundaries = [10.49, 10.5, 16.49, 16.5].map(seconds => ({ seconds, ...streetCarTiming(seconds) }));
 if (!boundaries[0].visible || boundaries[1].visible || boundaries[2].visible || !boundaries[3].visible) {
   throw new Error('Unexpected street-car timing at pass boundaries');

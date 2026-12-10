@@ -1,0 +1,328 @@
+{
+  "sourceSha256": "ccb154ed687fa448a1230cda696b7155a29df3b0a055623f00b559032607bed7",
+  "finalSourceSha256": "ccb154ed687fa448a1230cda696b7155a29df3b0a055623f00b559032607bed7",
+  "metadata": {
+    "width": 1500,
+    "height": 1200,
+    "samples": [
+      {
+        "scene": 0,
+        "context": [
+          285,
+          300,
+          55,
+          100
+        ],
+        "scale": 3,
+        "visible": true,
+        "progress": 0.0999999999999999,
+        "distance": 0.14499999999999985,
+        "alpha": 1,
+        "x": 309,
+        "y": 367.0897172075023,
+        "width": 5.333333333333333,
+        "desiredWidth": 5.275000000000001,
+        "nativeWidth": 16,
+        "height": 7.666666666666666,
+        "seconds": -2.0999999999999996
+      },
+      {
+        "scene": 0,
+        "context": [
+          285,
+          300,
+          55,
+          100
+        ],
+        "scale": 3,
+        "visible": true,
+        "progress": 0.25,
+        "distance": 0.34375,
+        "alpha": 1,
+        "x": 309.33521720178663,
+        "y": 357.6591311928535,
+        "width": 4.333333333333333,
+        "desiredWidth": 4.28125,
+        "nativeWidth": 13,
+        "height": 6.229166666666666,
+        "seconds": 0
+      },
+      {
+        "scene": 0,
+        "context": [
+          285,
+          300,
+          55,
+          100
+        ],
+        "scale": 3,
+        "visible": true,
+        "progress": 0.45000000000000007,
+        "distance": 0.5737500000000001,
+        "alpha": 1,
+        "x": 311.99368371171033,
+        "y": 347.0252651531587,
+        "width": 3,
+        "desiredWidth": 3.1312499999999996,
+        "nativeWidth": 9,
+        "height": 4.3125,
+        "seconds": 2.8
+      },
+      {
+        "scene": 0,
+        "context": [
+          285,
+          300,
+          55,
+          100
+        ],
+        "scale": 3,
+        "visible": true,
+        "progress": 0.6500000000000001,
+        "distance": 0.76375,
+        "alpha": 1,
+        "x": 314.0649913376647,
+        "y": 338.22010394802356,
+        "width": 2.3333333333333335,
+        "desiredWidth": 2.18125,
+        "nativeWidth": 7,
+        "height": 3.354166666666667,
+        "seconds": 5.6
+      },
+      {
+        "scene": 0,
+        "context": [
+          285,
+          300,
+          55,
+          100
+        ],
+        "scale": 3,
+        "visible": true,
+        "progress": 0.9000000000000001,
+        "distance": 0.945,
+        "alpha": 0.6666666666666659,
+        "x": 314.7823260256997,
+        "y": 329.6120876916034,
+        "width": 1.3333333333333333,
+        "desiredWidth": 1.2750000000000004,
+        "nativeWidth": 4,
+        "height": 1.9166666666666665,
+        "seconds": 9.1
+      },
+      {
+        "scene": 1,
+        "context": [
+          335,
+          146,
+          45,
+          54
+        ],
+        "scale": 8,
+        "visible": true,
+        "progress": 0.0999999999999999,
+        "distance": 0.14499999999999985,
+        "alpha": 1,
+        "x": 357,
+        "y": 187.45425266937178,
+        "width": 3.625,
+        "desiredWidth": 3.5650000000000004,
+        "nativeWidth": 29,
+        "height": 5.2109375,
+        "seconds": -2.0999999999999996
+      },
+      {
+        "scene": 1,
+        "context": [
+          335,
+          146,
+          45,
+          54
+        ],
+        "scale": 8,
+        "visible": true,
+        "progress": 0.25,
+        "distance": 0.34375,
+        "alpha": 1,
+        "x": 356.4056508284099,
+        "y": 179.90938430773127,
+        "width": 3,
+        "desiredWidth": 2.96875,
+        "nativeWidth": 24,
+        "height": 4.3125,
+        "seconds": 0
+      },
+      {
+        "scene": 1,
+        "context": [
+          335,
+          146,
+          45,
+          54
+        ],
+        "scale": 8,
+        "visible": true,
+        "progress": 0.45000000000000007,
+        "distance": 0.5737500000000001,
+        "alpha": 1,
+        "x": 354.74441645790506,
+        "y": 171.27096558110642,
+        "width": 2.25,
+        "desiredWidth": 2.2787499999999996,
+        "nativeWidth": 18,
+        "height": 3.234375,
+        "seconds": 2.8
+      },
+      {
+        "scene": 1,
+        "context": [
+          335,
+          146,
+          45,
+          54
+        ],
+        "scale": 8,
+        "visible": true,
+        "progress": 0.6500000000000001,
+        "distance": 0.76375,
+        "alpha": 1,
+        "x": 354.69897573941864,
+        "y": 164.03072781743998,
+        "width": 1.75,
+        "desiredWidth": 1.7087499999999998,
+        "nativeWidth": 14,
+        "height": 2.515625,
+        "seconds": 5.6
+      },
+      {
+        "scene": 1,
+        "context": [
+          335,
+          146,
+          45,
+          54
+        ],
+        "scale": 8,
+        "visible": true,
+        "progress": 0.9000000000000001,
+        "distance": 0.945,
+        "alpha": 0.6666666666666659,
+        "x": 354.9299202779599,
+        "y": 157.10239166120294,
+        "width": 1.125,
+        "desiredWidth": 1.165,
+        "nativeWidth": 9,
+        "height": 1.6171875,
+        "seconds": 9.1
+      },
+      {
+        "scene": 2,
+        "context": [
+          375,
+          922,
+          70,
+          190
+        ],
+        "scale": 2,
+        "visible": true,
+        "progress": 0.0999999999999999,
+        "distance": 0.14499999999999985,
+        "alpha": 1,
+        "x": 409,
+        "y": 1072.476551564019,
+        "width": 8.5,
+        "desiredWidth": 8.695000000000002,
+        "nativeWidth": 17,
+        "height": 12.21875,
+        "seconds": -2.0999999999999996
+      },
+      {
+        "scene": 2,
+        "context": [
+          375,
+          922,
+          70,
+          190
+        ],
+        "scale": 2,
+        "visible": true,
+        "progress": 0.25,
+        "distance": 0.34375,
+        "alpha": 1,
+        "x": 410.9776148549322,
+        "y": 1043.0596676827863,
+        "width": 7,
+        "desiredWidth": 6.90625,
+        "nativeWidth": 14,
+        "height": 10.0625,
+        "seconds": 0
+      },
+      {
+        "scene": 2,
+        "context": [
+          375,
+          922,
+          70,
+          190
+        ],
+        "scale": 2,
+        "visible": true,
+        "progress": 0.45000000000000007,
+        "distance": 0.5737500000000001,
+        "alpha": 1,
+        "x": 413.90989802613166,
+        "y": 1009.0451828968729,
+        "width": 5,
+        "desiredWidth": 4.83625,
+        "nativeWidth": 10,
+        "height": 7.1875,
+        "seconds": 2.8
+      },
+      {
+        "scene": 2,
+        "context": [
+          375,
+          922,
+          70,
+          190
+        ],
+        "scale": 2,
+        "visible": true,
+        "progress": 0.6500000000000001,
+        "distance": 0.76375,
+        "alpha": 1,
+        "x": 410.04924455478516,
+        "y": 981.1348629725393,
+        "width": 3,
+        "desiredWidth": 3.1262499999999998,
+        "nativeWidth": 6,
+        "height": 4.3125,
+        "seconds": 5.6
+      },
+      {
+        "scene": 2,
+        "context": [
+          375,
+          922,
+          70,
+          190
+        ],
+        "scale": 2,
+        "visible": true,
+        "progress": 0.9000000000000001,
+        "distance": 0.945,
+        "alpha": 0.6666666666666659,
+        "x": 401.9307291287622,
+        "y": 955.6198957347818,
+        "width": 1.5,
+        "desiredWidth": 1.4950000000000006,
+        "nativeWidth": 3,
+        "height": 2.15625,
+        "seconds": 9.1
+      }
+    ]
+  },
+  "method": "Image-generation textures composited by /scripts/generated-street-car-review-entry.ts; no original artwork drawn and no simulated wait.",
+  "rgbaUnchanged": true,
+  "adoption": "PENDING_LLM_VISUAL_REVIEW"
+}
