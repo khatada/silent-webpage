@@ -5,9 +5,15 @@ export const windsockArt = { image: 'art/rooftop-windsock.png', support: [12, 77
   cloth: [[35, 74, 93, 64], [154, 74, 92, 64], [272, 74, 88, 64], [387, 74, 90, 64], [504, 74, 91, 64]],
   order: [0, 1, 2, 1, 0, 3, 4, 3], holds: [0.6, 0.35, 0.55, 0.35, 0.6, 0.35, 0.55, 0.35] } as const;
 
+/** Six cloth cycles form one smooth lull/gust, driven only by shared scene time. */
+export const windsockGustPeriod = windsockArt.holds.reduce((sum, hold) => sum + hold, 0) * 6;
+
 export function windsockFrame(seconds: number) {
   const period = windsockArt.holds.reduce((sum, hold) => sum + hold, 0);
-  let phase = ((seconds % period) + period) % period;
+  const gustTime = ((seconds % windsockGustPeriod) + windsockGustPeriod) % windsockGustPeriod;
+  // The motion clock runs continuously at 0.5–1.5x, never stopping or reversing.
+  const motionTime = gustTime - windsockGustPeriod / (4 * Math.PI) * Math.sin(2 * Math.PI * gustTime / windsockGustPeriod);
+  let phase = motionTime % period;
   for (let index = 0; index < windsockArt.holds.length; index++) {
     if (phase < windsockArt.holds[index]) return windsockArt.order[index];
     phase -= windsockArt.holds[index];

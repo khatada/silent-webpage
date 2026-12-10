@@ -1,5 +1,5 @@
 {
-  "sourceSha256": "ccb154ed687fa448a1230cda696b7155a29df3b0a055623f00b559032607bed7",
+  "sourceSha256": "e395b16d689fd8cd538e5e37dbf9f1e6d0d180b1b65f12d452433cde339986fd",
   "images": [
     {
       "image": "public/art/tokyo-night.png",
@@ -4360,6 +4360,132 @@
       "decision": "accepted",
       "reviewedBy": "LLM",
       "reason": "補正後0/2/4/6/7/8/9/10/10.5/16.5/20秒の本番路地を親LLMが実閲覧。遠ざかる移動と終端の消失、20秒後の復帰を確認し採用。縦長では遠景車が建物に隠れるため終盤速度の実寸評価は限定的。境界は計算値であり撮影RAFに遅れがある。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust/compact-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust/compact-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後全景を親/担当LLMが実閲覧。夜景・猫の接地・構図と格子に目立つ破綻なし。横長以外で吹き流しが誤表示されないことを確認し採用。静止画から速度の滑らかさは断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust/desktop-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust/desktop-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後全景を親/担当LLMが実閲覧。夜景・猫の接地・構図と格子に目立つ破綻なし。横長以外で吹き流しが誤表示されないことを確認し採用。静止画から速度の滑らかさは断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust/landscape-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust/landscape-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後全景を親/担当LLMが実閲覧。夜景・猫の接地・構図と格子に目立つ破綻なし。横長以外で吹き流しが誤表示されないことを確認し採用。静止画から速度の滑らかさは断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust/mobile-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust/mobile-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後全景を親/担当LLMが実閲覧。夜景・猫の接地・構図と格子に目立つ破綻なし。横長以外で吹き流しが誤表示されないことを確認し採用。静止画から速度の滑らかさは断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust/narrow-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust/narrow-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後全景を親/担当LLMが実閲覧。夜景・猫の接地・構図と格子に目立つ破綻なし。横長以外で吹き流しが誤表示されないことを確認し採用。静止画から速度の滑らかさは断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust/portrait-boundary-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust/portrait-boundary-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後全景を親/担当LLMが実閲覧。夜景・猫の接地・構図と格子に目立つ破綻なし。横長以外で吹き流しが誤表示されないことを確認し採用。静止画から速度の滑らかさは断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust/portrait-large-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust/portrait-large-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後全景を親/担当LLMが実閲覧。夜景・猫の接地・構図と格子に目立つ破綻なし。横長以外で吹き流しが誤表示されないことを確認し採用。静止画から速度の滑らかさは断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust/small-mobile-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust/small-mobile-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後全景を親/担当LLMが実閲覧。夜景・猫の接地・構図と格子に目立つ破綻なし。横長以外で吹き流しが誤表示されないことを確認し採用。静止画から速度の滑らかさは断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust/small-phone-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust/small-phone-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後全景を親/担当LLMが実閲覧。夜景・猫の接地・構図と格子に目立つ破綻なし。横長以外で吹き流しが誤表示されないことを確認し採用。静止画から速度の滑らかさは断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust/tall-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust/tall-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後全景を親/担当LLMが実閲覧。夜景・猫の接地・構図と格子に目立つ破綻なし。横長以外で吹き流しが誤表示されないことを確認し採用。静止画から速度の滑らかさは断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust/wide-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust/wide-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後全景を親/担当LLMが実閲覧。夜景・猫の接地・構図と格子に目立つ破綻なし。横長以外で吹き流しが誤表示されないことを確認し採用。静止画から速度の滑らかさは断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust-poses/atlas-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust-poses/atlas-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "親LLMが補正後3画面の生成背景と全5姿勢を実閲覧。支柱と接続部を保ち、布の上下の動きが周囲に自然になじむため採用。生成素材を再利用し原画の描画はない。固定部/領域外変更0の計測を保持。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust-motion/compact-full-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust-motion/compact-full-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "親LLMが補正後の本番全景/時系列を実閲覧。弱風/強風区間の布姿勢と固定支柱、猫との前後を確認し採用。0〜11.8秒の有限撮影で全周期の速度感は証明しない。画素変化には周囲の動きも含む。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust-motion/compact-poses-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust-motion/compact-poses-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "親LLMが補正後の本番全景/時系列を実閲覧。弱風/強風区間の布姿勢と固定支柱、猫との前後を確認し採用。0〜11.8秒の有限撮影で全周期の速度感は証明しない。画素変化には周囲の動きも含む。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust-motion/landscape-full-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust-motion/landscape-full-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "親LLMが補正後の本番全景/時系列を実閲覧。弱風/強風区間の布姿勢と固定支柱、猫との前後を確認し採用。0〜11.8秒の有限撮影で全周期の速度感は証明しない。画素変化には周囲の動きも含む。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust-motion/landscape-poses-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust-motion/landscape-poses-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "親LLMが補正後の本番全景/時系列を実閲覧。弱風/強風区間の布姿勢と固定支柱、猫との前後を確認し採用。0〜11.8秒の有限撮影で全周期の速度感は証明しない。画素変化には周囲の動きも含む。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust-motion/wide-full-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust-motion/wide-full-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "親LLMが補正後の本番全景/時系列を実閲覧。弱風/強風区間の布姿勢と固定支柱、猫との前後を確認し採用。0〜11.8秒の有限撮影で全周期の速度感は証明しない。画素変化には周囲の動きも含む。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-windsock-gust-motion/wide-poses-corrected.png",
+      "report": "art-reviews/2026-12-10-windsock-gust-motion/wide-poses-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "親LLMが補正後の本番全景/時系列を実閲覧。弱風/強風区間の布姿勢と固定支柱、猫との前後を確認し採用。0〜11.8秒の有限撮影で全周期の速度感は証明しない。画素変化には周囲の動きも含む。"
     }
   ]
 }

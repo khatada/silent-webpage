@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-windsock-gust/landscape-source.png",
+    "width": 1688,
+    "height": 780,
+    "sha256": "396c56ec6a110533a515074f9757a79fbd16a67d6c1399d0a1d374ecfb8e0b9d"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-windsock-gust/landscape-corrected.png",
+    "width": 1688,
+    "height": 780,
+    "sha256": "b2e17e6f4bff1a0785317c4848fc0f1856144a103effb71b214ab657f58f6933"
+  },
+  "grid": {
+    "cellSize": 2,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 2
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

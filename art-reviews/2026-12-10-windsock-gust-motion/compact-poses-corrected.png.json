@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-windsock-gust-motion/compact-poses-source.png",
+    "width": 321,
+    "height": 376,
+    "sha256": "084bfa176e6772277de112ef9789e530d900e432a70a353f8d32243ac3c2f98f"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-windsock-gust-motion/compact-poses-corrected.png",
+    "width": 321,
+    "height": 376,
+    "sha256": "084bfa176e6772277de112ef9789e530d900e432a70a353f8d32243ac3c2f98f"
+  },
+  "grid": {
+    "cellSize": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 1
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}
