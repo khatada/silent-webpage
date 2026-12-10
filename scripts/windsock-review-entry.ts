@@ -20,7 +20,7 @@ export async function renderWindsockReview() {
     const actor = factory.createSprite(g), target = RenderTexture.create({ width, height, resolution: 1 });
     const left = Math.floor(g.left) - 8, top = Math.floor(g.top) - 8;
     let original: Uint8ClampedArray | undefined, first: Uint8ClampedArray | undefined;
-    for (const [column, seconds] of [undefined, 0.1, 0.7, 1.1, 2.6, 3].entries()) {
+    for (const [column, seconds] of [undefined, 0.1, 1.35, 2, 4.1, 4.8].entries()) {
       if (seconds !== undefined) { factory.update(actor, seconds); scene.addChild(actor.root); }
       app.renderer.render({ container: scene, target, clear: true }); const pixels = app.renderer.extract.pixels(target);
       if (pixels.width !== width || pixels.height !== height) throw new Error('Wrong extract dimensions');

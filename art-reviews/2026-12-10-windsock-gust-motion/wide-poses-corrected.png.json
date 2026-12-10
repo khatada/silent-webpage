@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-windsock-gust-motion/wide-poses-source.png",
+    "width": 531,
+    "height": 628,
+    "sha256": "5c4f3ef5afd5b30d53e65893f4caaace0a0d434bfae13e87cdc211a417225540"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-windsock-gust-motion/wide-poses-corrected.png",
+    "width": 531,
+    "height": 628,
+    "sha256": "5c4f3ef5afd5b30d53e65893f4caaace0a0d434bfae13e87cdc211a417225540"
+  },
+  "grid": {
+    "cellSize": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 1
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

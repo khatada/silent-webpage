@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-windsock-gust/compact-source.png",
+    "width": 800,
+    "height": 600,
+    "sha256": "b83fa518658ecff92bb8fcd1d5d4ad3ac1b2c5fff92d0e83834ca1313d6359b3"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-windsock-gust/compact-corrected.png",
+    "width": 800,
+    "height": 600,
+    "sha256": "d3c0e4c9bb3a7e2b985f24f8ab969f2f0257772f9615840f41d40d416ee6f9e4"
+  },
+  "grid": {
+    "cellSize": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 1
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

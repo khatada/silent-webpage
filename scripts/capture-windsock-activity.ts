@@ -1,3 +1,4 @@
+import { parseArgs } from 'node:util';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import { PNG } from 'pngjs';
@@ -6,7 +7,9 @@ import { generatedLayout } from '../src/generated-layout';
 import { windsockGeometry } from '../src/image-windsock';
 import { artSourceHash } from './art-source-hash';
 
-const output = 'art-reviews/2026-10-31-windsock-active';
+const { values } = parseArgs({ options: { output: { type: 'string' } } });
+const output = values.output || 'art-reviews/2026-10-31-windsock-active';
+const times = [0, 1.35, 2, 3.6, 4.1, 10, 10.6, 11, 11.4, 11.8];
 await mkdir(output, { recursive: false });
 const sourceSha256 = await artSourceHash();
 const results: unknown[] = [];
@@ -34,7 +37,7 @@ for (const [name, width, height] of [['wide', 2560, 1080], ['compact', 800, 600]
       width: Math.ceil(geo.right - geo.left) + 2 * margin, height: Math.ceil(geo.y - geo.top) + 2 * margin };
     const shots: PNG[] = [];
     let milliseconds = 0;
-    for (const second of [0, 0.75, 1.2, 2.6, 3.2, 3.7]) {
+    for (const second of times) {
       while (milliseconds < second * 1000) {
         const step = Math.min(1000, second * 1000 - milliseconds);
         await page.clock.runFor(step); milliseconds += step;
@@ -42,12 +45,12 @@ for (const [name, width, height] of [['wide', 2560, 1080], ['compact', 800, 600]
       const shot = PNG.sync.read(await page.screenshot({ animations: 'allow', scale: 'device', timeout: 15000 }));
       if (shot.width !== width || shot.height !== height) throw new Error(`${name}: unexpected screenshot size`);
       shots.push(shot);
-      if (second === 3.2) {
+      if (second === 11.4) {
         const file = `${output}/${name}-full-source.png`;
         await writeFile(file, PNG.sync.write(shot)); correct(file);
       }
     }
-    const atlas = new PNG({ width: crop.width * 3, height: crop.height * 2 });
+    const atlas = new PNG({ width: crop.width * 3, height: crop.height * Math.ceil(times.length / 3) });
     const differences = [];
     for (const [i, shot] of shots.entries()) {
       PNG.bitblt(shot, atlas, crop.x, crop.y, crop.width, crop.height, (i % 3) * crop.width, Math.floor(i / 3) * crop.height);
@@ -75,7 +78,7 @@ for (const [name, width, height] of [['wide', 2560, 1080], ['compact', 800, 600]
     await page.locator('canvas[data-motion="running"]').waitFor({ state: 'attached' });
     await page.clock.runFor(500);
     if (errors.length) throw new Error(errors.join('\n'));
-    results.push({ name, viewport: [width, height], dpr: 1, crop, geometry: geo, times: [0, 0.75, 1.2, 2.6, 3.2, 3.7],
+    results.push({ name, viewport: [width, height], dpr: 1, crop, geometry: geo, times: times,
       changedPixelsVsInitialInContext: differences, reducedMotionPauseRgbaExact: pauseExact, resized, resumed: true });
   } finally { await browser.close(); }
 }
