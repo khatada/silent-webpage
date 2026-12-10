@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-street-car-easing-motion/landscape-full-source.png",
+    "width": 1688,
+    "height": 780,
+    "sha256": "05b761c24bbdcaa9c22585fbcf53ba82e61ea3ba3d87eb45f9261073ab1f43d0"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-street-car-easing-motion/landscape-full-corrected.png",
+    "width": 1688,
+    "height": 780,
+    "sha256": "05b761c24bbdcaa9c22585fbcf53ba82e61ea3ba3d87eb45f9261073ab1f43d0"
+  },
+  "grid": {
+    "cellSize": 2,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 2
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

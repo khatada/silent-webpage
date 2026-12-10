@@ -1,5 +1,5 @@
 {
-  "sourceSha256": "fd15718baad97a1918bdd16dda10b079006c838b9da95d8eb9e2eff58fc747ee",
+  "sourceSha256": "ccb154ed687fa448a1230cda696b7155a29df3b0a055623f00b559032607bed7",
   "images": [
     {
       "image": "public/art/tokyo-night.png",
@@ -4077,140 +4077,289 @@
     {
       "image": "art-reviews/2026-11-10-street-car-scenes/compact-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-scenes/compact-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "補正後の初期11全景をLLMが原寸実閲覧。街・線路・屋上の構図と格子整列を確認し採用。初期車は計算上従来同じ25%進捗で、静止画は速度や全遮蔽時刻の証拠ではない。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-scenes/desktop-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-scenes/desktop-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "補正後の初期11全景をLLMが原寸実閲覧。街・線路・屋上の構図と格子整列を確認し採用。初期車は計算上従来同じ25%進捗で、静止画は速度や全遮蔽時刻の証拠ではない。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-scenes/landscape-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-scenes/landscape-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "補正後の初期11全景をLLMが原寸実閲覧。街・線路・屋上の構図と格子整列を確認し採用。初期車は計算上従来同じ25%進捗で、静止画は速度や全遮蔽時刻の証拠ではない。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-scenes/mobile-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-scenes/mobile-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "補正後の初期11全景をLLMが原寸実閲覧。街・線路・屋上の構図と格子整列を確認し採用。初期車は計算上従来同じ25%進捗で、静止画は速度や全遮蔽時刻の証拠ではない。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-scenes/narrow-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-scenes/narrow-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "補正後の初期11全景をLLMが原寸実閲覧。街・線路・屋上の構図と格子整列を確認し採用。初期車は計算上従来同じ25%進捗で、静止画は速度や全遮蔽時刻の証拠ではない。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-scenes/portrait-boundary-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-scenes/portrait-boundary-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "補正後の初期11全景をLLMが原寸実閲覧。街・線路・屋上の構図と格子整列を確認し採用。初期車は計算上従来同じ25%進捗で、静止画は速度や全遮蔽時刻の証拠ではない。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-scenes/portrait-large-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-scenes/portrait-large-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "補正後の初期11全景をLLMが原寸実閲覧。街・線路・屋上の構図と格子整列を確認し採用。初期車は計算上従来同じ25%進捗で、静止画は速度や全遮蔽時刻の証拠ではない。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-scenes/small-mobile-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-scenes/small-mobile-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "補正後の初期11全景をLLMが原寸実閲覧。街・線路・屋上の構図と格子整列を確認し採用。初期車は計算上従来同じ25%進捗で、静止画は速度や全遮蔽時刻の証拠ではない。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-scenes/small-phone-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-scenes/small-phone-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "補正後の初期11全景をLLMが原寸実閲覧。街・線路・屋上の構図と格子整列を確認し採用。初期車は計算上従来同じ25%進捗で、静止画は速度や全遮蔽時刻の証拠ではない。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-scenes/tall-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-scenes/tall-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "補正後の初期11全景をLLMが原寸実閲覧。街・線路・屋上の構図と格子整列を確認し採用。初期車は計算上従来同じ25%進捗で、静止画は速度や全遮蔽時刻の証拠ではない。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-scenes/wide-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-scenes/wide-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "補正後の初期11全景をLLMが原寸実閲覧。街・線路・屋上の構図と格子整列を確認し採用。初期車は計算上従来同じ25%進捗で、静止画は速度や全遮蔽時刻の証拠ではない。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-frequency/desktop-full-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-frequency/desktop-full-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "本番3構図の補正後動作6画像をLLMが原寸実閲覧。0/2/4/6秒の位置・縮小変化と20秒後の通過を確認。16.5秒の開始は遮蔽内で、正確な境界と6秒休止は計算値。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-frequency/desktop-road-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-frequency/desktop-road-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "本番3構図の補正後動作6画像をLLMが原寸実閲覧。0/2/4/6秒の位置・縮小変化と20秒後の通過を確認。16.5秒の開始は遮蔽内で、正確な境界と6秒休止は計算値。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-frequency/landscape-full-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-frequency/landscape-full-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "本番3構図の補正後動作6画像をLLMが原寸実閲覧。0/2/4/6秒の位置・縮小変化と20秒後の通過を確認。16.5秒の開始は遮蔽内で、正確な境界と6秒休止は計算値。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-frequency/landscape-road-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-frequency/landscape-road-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "本番3構図の補正後動作6画像をLLMが原寸実閲覧。0/2/4/6秒の位置・縮小変化と20秒後の通過を確認。16.5秒の開始は遮蔽内で、正確な境界と6秒休止は計算値。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-frequency/tall-full-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-frequency/tall-full-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "本番3構図の補正後動作6画像をLLMが原寸実閲覧。0/2/4/6秒の位置・縮小変化と20秒後の通過を確認。16.5秒の開始は遮蔽内で、正確な境界と6秒休止は計算値。"
     },
     {
       "image": "art-reviews/2026-11-10-street-car-frequency/tall-road-corrected.png",
       "report": "art-reviews/2026-11-10-street-car-frequency/tall-road-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "本番3構図の補正後動作6画像をLLMが原寸実閲覧。0/2/4/6秒の位置・縮小変化と20秒後の通過を確認。16.5秒の開始は遮蔽内で、正確な境界と6秒休止は計算値。"
     },
     {
       "image": "art-reviews/2026-11-12-lively-window-lights-final-v3/desktop-skyline-corrected.png",
       "report": "art-reviews/2026-11-12-lively-window-lights-final-v3/desktop-skyline-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "本番desktopの0〜12秒7時点を補正後に親/独立LLMが原寸実閲覧。遠景と住宅の灯りが別位相で変化し、一斉点滅・ストロボ・窓枠や格子の破損がないため採用。"
     },
     {
       "image": "art-reviews/2026-11-12-lively-window-lights-final-v3/wide-skyline-corrected.png",
       "report": "art-reviews/2026-11-12-lively-window-lights-final-v3/wide-skyline-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "本番wideの0〜12秒7時点を補正後に親/独立LLMが原寸実閲覧。広い街の左右・中央で明暗分布が変わり、明るい窓を残して同期せず、構図と細部を保持するため採用。"
     },
     {
       "image": "art-reviews/2026-11-12-lively-window-lights-final-v3/portrait-skyline-corrected.png",
       "report": "art-reviews/2026-11-12-lively-window-lights-final-v3/portrait-skyline-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "本番portraitの0〜12秒7時点を補正後に親/独立LLMが原寸実閲覧。高層ビルの小窓と住宅の大窓が独立して変わり、DPR2でもにじみや窓外へのはみ出しがないため採用。"
     },
     {
       "image": "art-reviews/2026-11-12-lively-window-lights-final-v3/desktop-6-corrected.png",
       "report": "art-reviews/2026-11-12-lively-window-lights-final-v3/desktop-6-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "6秒時点の補正後全景を親/独立LLMが原寸実閲覧。遠景・近景とも暖色灯を十分に残し、屋上と乗り物を含む構図の静けさを維持するため採用。"
     },
     {
       "image": "art-reviews/2026-11-12-lively-window-lights-final-v3/wide-6-corrected.png",
       "report": "art-reviews/2026-11-12-lively-window-lights-final-v3/wide-6-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "6秒時点の補正後wide全景を親/独立LLMが原寸実閲覧。灯りが街全体へ分散し、過度な明暗塊や一斉消灯、背景格子の破損がないため採用。"
     },
     {
       "image": "art-reviews/2026-11-12-lively-window-lights-final-v3/portrait-6-corrected.png",
       "report": "art-reviews/2026-11-12-lively-window-lights-final-v3/portrait-6-corrected.png.json",
-      "decision": "accepted", "reviewedBy": "LLM",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
       "reason": "6秒時点の補正後portrait全景を親/独立LLMが原寸実閲覧。遠景・住宅の灯りを区別でき、壁・植栽・窓枠への暗幕の漏れがないため採用。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/atlas-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/atlas-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後3背景×5位相を親LLMが実閲覧。車の遠近縮小と路地内の上方向移動、前景の重なりを確認し採用。縦長では終盤の車は遮蔽される。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/compact-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/compact-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/desktop-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/desktop-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/landscape-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/landscape-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/mobile-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/mobile-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/narrow-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/narrow-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/portrait-boundary-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/portrait-boundary-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/portrait-large-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/portrait-large-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/small-mobile-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/small-mobile-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/small-phone-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/small-phone-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/tall-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/tall-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing/wide-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing/wide-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing-motion/desktop-full-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing-motion/desktop-full-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing-motion/desktop-road-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing-motion/desktop-road-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後0/2/4/6/7/8/9/10/10.5/16.5/20秒の本番路地を親LLMが実閲覧。遠ざかる移動と終端の消失、20秒後の復帰を確認し採用。縦長では遠景車が建物に隠れるため終盤速度の実寸評価は限定的。境界は計算値であり撮影RAFに遅れがある。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing-motion/landscape-full-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing-motion/landscape-full-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing-motion/landscape-road-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing-motion/landscape-road-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後0/2/4/6/7/8/9/10/10.5/16.5/20秒の本番路地を親LLMが実閲覧。遠ざかる移動と終端の消失、20秒後の復帰を確認し採用。縦長では遠景車が建物に隠れるため終盤速度の実寸評価は限定的。境界は計算値であり撮影RAFに遅れがある。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing-motion/tall-full-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing-motion/tall-full-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後画像をLLMが実際に閲覧。夜景・屋上・路地の構図、格子と前景遮蔽に目立つ破綻がなく採用。小さな車の速度感は静止画から断定しない。"
+    },
+    {
+      "image": "art-reviews/2026-12-10-street-car-easing-motion/tall-road-corrected.png",
+      "report": "art-reviews/2026-12-10-street-car-easing-motion/tall-road-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後0/2/4/6/7/8/9/10/10.5/16.5/20秒の本番路地を親LLMが実閲覧。遠ざかる移動と終端の消失、20秒後の復帰を確認し採用。縦長では遠景車が建物に隠れるため終盤速度の実寸評価は限定的。境界は計算値であり撮影RAFに遅れがある。"
     }
   ]
 }

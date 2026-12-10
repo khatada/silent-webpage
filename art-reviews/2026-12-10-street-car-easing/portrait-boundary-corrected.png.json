@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-street-car-easing/portrait-boundary-source.png",
+    "width": 1024,
+    "height": 1537,
+    "sha256": "425b403d625749d3c2916489913081dc2060d1d00b35531bc13a9b7bc67457c8"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-street-car-easing/portrait-boundary-corrected.png",
+    "width": 1024,
+    "height": 1537,
+    "sha256": "c749afce30344db2f808b14eb8658703282143c00d077557a4e46bb3de9b34f5"
+  },
+  "grid": {
+    "cellSize": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 1
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

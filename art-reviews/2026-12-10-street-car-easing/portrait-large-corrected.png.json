@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-street-car-easing/portrait-large-source.png",
+    "width": 900,
+    "height": 1600,
+    "sha256": "ddcb9b4828d88f443db12ad6d73442e4778e67520ab6dc5e2327941236153942"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-street-car-easing/portrait-large-corrected.png",
+    "width": 900,
+    "height": 1600,
+    "sha256": "e6e5887b1880484a94826233d539c1ebe3c3b09276a28a320299b533faedbc1d"
+  },
+  "grid": {
+    "cellSize": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 1
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

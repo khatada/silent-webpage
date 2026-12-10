@@ -3,13 +3,22 @@ import { streetCarInitialOffset, streetCarPeriod, streetCarTiming, streetCarTrav
 
 describe('street car timing', () => {
   it('starts a quarter through travel and repeats on shared scene time', () => {
-    expect(streetCarTiming(0)).toEqual({ progress: 0.25, distance: 0.4375, visible: true, alpha: 1 });
+    expect(streetCarTiming(0)).toEqual({ progress: 0.25, distance: 0.34375, visible: true, alpha: 1 });
     expect(streetCarTravel / streetCarPeriod).toBe(0.7);
     expect(streetCarTiming(-streetCarInitialOffset)).toEqual({ progress: 0, distance: 0, visible: true, alpha: 1 });
     for (const seconds of [-3.5, 0, 3.5, 8.5, 10.5, 13.5, 16.5]) {
       for (const offset of [-streetCarPeriod, streetCarPeriod, streetCarPeriod * 5]) {
         expect(streetCarTiming(seconds + offset)).toEqual(streetCarTiming(seconds));
       }
+    }
+  });
+  it('keeps moving through the distant quarter of the route', () => {
+    const at = (progress: number) => streetCarTiming(progress * streetCarTravel - streetCarInitialOffset).distance;
+    expect(at(1) - at(0.75)).toBeCloseTo(0.15625);
+    // Every final one-second interval retains at least the terminal speed.
+    for (let second = 10; second < streetCarTravel; second++) {
+      const movement = at((second + 1) / streetCarTravel) - at(second / streetCarTravel);
+      expect(movement).toBeGreaterThanOrEqual(0.5 / streetCarTravel);
     }
   });
   it('finishes invisibly and leaves exactly six seconds before the next pass', () => {

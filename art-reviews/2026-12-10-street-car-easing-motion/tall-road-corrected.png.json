@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-10-street-car-easing-motion/tall-road-source.png",
+    "width": 140,
+    "height": 4180,
+    "sha256": "d6ad45b6df54cf1ce1e15aaa66453b64a27ab637ece21cd3be87d482432ddb06"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-10-street-car-easing-motion/tall-road-corrected.png",
+    "width": 140,
+    "height": 4180,
+    "sha256": "d6ad45b6df54cf1ce1e15aaa66453b64a27ab637ece21cd3be87d482432ddb06"
+  },
+  "grid": {
+    "cellSize": 2,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 2
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}
