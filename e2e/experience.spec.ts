@@ -56,3 +56,23 @@ test('OS reduced motion is respected and settings work with the keyboard', async
   await expect(page.getByRole('dialog')).not.toBeVisible();
   await expect(openSettings).toBeFocused();
 });
+
+test('settings close button has a forgiving touch target on a narrow phone', async ({ page, hasTouch }) => {
+  test.skip(!hasTouch, 'This check exercises the touch-only hit area.');
+  await page.setViewportSize({ width: 320, height: 568 });
+  await page.goto('./');
+  await expect(page.locator('html')).toHaveAttribute('data-ready', 'true');
+
+  const opener = page.getByRole('button', { name: '設定を開く' });
+  await opener.tap();
+  const dialog = page.getByRole('dialog');
+  const close = page.getByRole('button', { name: '設定を閉じる' });
+  const bounds = await close.boundingBox();
+  expect(bounds?.width).toBeGreaterThanOrEqual(44);
+  expect(bounds?.height).toBeGreaterThanOrEqual(44);
+
+  // Tap inside the expanded target but outside the old 32px target.
+  await close.tap({ position: { x: 3, y: 3 } });
+  await expect(dialog).not.toBeVisible();
+  await expect(opener).toBeFocused();
+});
