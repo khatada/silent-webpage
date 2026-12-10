@@ -16,8 +16,11 @@ const volume = document.querySelector<HTMLInputElement>('#volume')!;
 const motion = document.querySelector<HTMLInputElement>('#reduce-motion')!;
 const motionDescription = document.querySelector<HTMLElement>('#motion-description')!;
 const status = document.querySelector<HTMLParagraphElement>('#status')!;
+const audioStatus = document.querySelector<HTMLParagraphElement>('#audio-status')!;
 const audio = new Soundscape();
 let desiredSound: SoundMode = 'off';
+let appliedSound: SoundMode = 'off';
+let audioRequest = 0;
 let scene: Awaited<ReturnType<typeof createScene>> | undefined;
 function save() {
   try { localStorage.setItem(storageKey, JSON.stringify(preferences)); } catch { /* Settings still work without storage. */ }
@@ -53,11 +56,18 @@ dialog.addEventListener('click', event => { if (event.target === dialog) {
 function notify(message: string) { status.textContent = message; status.hidden = false; }
 document.querySelectorAll<HTMLInputElement>('input[name="sound"]').forEach(input => {
   input.addEventListener('change', () => {
-    desiredSound = input.value as SoundMode;
-    void audio.setMode(desiredSound).then(() => { status.hidden = true; }).catch(() => {
-      desiredSound = 'off';
-      document.querySelector<HTMLInputElement>('input[value="off"]')!.checked = true;
-      notify('音を再生できませんでした。もう一度お試しください。');
+    const requestedSound = input.value as SoundMode;
+    const request = ++audioRequest;
+    desiredSound = requestedSound;
+    void audio.setMode(requestedSound).then(() => {
+      if (request !== audioRequest) return;
+      appliedSound = requestedSound;
+      audioStatus.textContent = '';
+    }).catch(() => {
+      if (request !== audioRequest) return;
+      desiredSound = appliedSound;
+      document.querySelector<HTMLInputElement>(`input[name="sound"][value="${appliedSound}"]`)!.checked = true;
+      audioStatus.textContent = '音を再生できませんでした。もう一度お試しください。';
     });
   });
 });
