@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-12-meteor-recurrence/desktop-source.png",
+    "width": 1116,
+    "height": 132,
+    "sha256": "9adcf6f4bca8151fede67e974b4558a6ad55ec229859d16503064bd35331dc17"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-12-meteor-recurrence/desktop-corrected.png",
+    "width": 1116,
+    "height": 132,
+    "sha256": "ee7b8df9009488f0c37505014f112ba6802c0f7d1a322eecb15a3d9ecd6154a2"
+  },
+  "grid": {
+    "cellSize": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 1
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}
