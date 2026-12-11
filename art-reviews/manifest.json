@@ -1,5 +1,5 @@
 {
-  "sourceSha256": "e395b16d689fd8cd538e5e37dbf9f1e6d0d180b1b65f12d452433cde339986fd",
+  "sourceSha256": "252b2b22b05d769d5f4d849816fbeca4b646c385f091586159a64f864c6317e9",
   "images": [
     {
       "image": "public/art/tokyo-night.png",
@@ -4486,6 +4486,20 @@
       "decision": "accepted",
       "reviewedBy": "LLM",
       "reason": "親LLMが補正後の本番全景/時系列を実閲覧。弱風/強風区間の布姿勢と固定支柱、猫との前後を確認し採用。0〜11.8秒の有限撮影で全周期の速度感は証明しない。画素変化には周囲の動きも含む。"
-    }
+    },
+    {
+        "image": "art-reviews/2026-12-12-meteor-recurrence/desktop-corrected.png",
+        "report": "art-reviews/2026-12-12-meteor-recurrence/desktop-corrected.png.json",
+        "decision": "accepted",
+        "reviewedBy": "LLM",
+        "reason": "LLMが補正後のPC全景と旧版/新版の空の比較6時点を実閲覧。流れ星は2回目が遅れ、細く淡いまま現れて消える。中央で一瞬飛行機と近づくが、軌跡と終盤の消え方を識別でき、街と屋上の構図は崩れないため採用。"
+      },
+      {
+        "image": "art-reviews/2026-12-12-meteor-recurrence/mobile-corrected.png",
+        "report": "art-reviews/2026-12-12-meteor-recurrence/mobile-corrected.png.json",
+        "decision": "accepted",
+        "reviewedBy": "LLM",
+        "reason": "LLMが補正後のスマホ全景と旧版/新版の空の比較6時点を実閲覧。狭幅で軌跡は小さいが同じ位置帯で2回目の登場と消失を確認。鳥や街の灯りを妨げず、2物理pxの格子を保つため採用。"
+      }
   ]
 }

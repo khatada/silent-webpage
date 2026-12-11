@@ -1,0 +1,58 @@
+{
+  "sourceSha256": "252b2b22b05d769d5f4d849816fbeca4b646c385f091586159a64f864c6317e9",
+  "baseline": "3e145e774fa507cd8d59755a32312497c346c4ff",
+  "method": "Both versions served as production builds. Chromium advanced the shared RAF clock by 100 ms per tick. Comparison sheets are lossless top-left sky crops from the actual rendered canvas. First row baseline, second row changed. Reviewed corrected sheets and corrected full production frames at 35.4 s.",
+  "seconds": [
+    4,
+    32,
+    34.6,
+    35.4,
+    36.3,
+    37
+  ],
+  "desktop": {
+    "viewport": [
+      800,
+      600
+    ],
+    "dpr": 1,
+    "skyCrop": [
+      18,
+      20,
+      204,
+      86
+    ],
+    "changedPixelsByTime": [
+      0,
+      73,
+      63,
+      77,
+      62,
+      0
+    ]
+  },
+  "mobile": {
+    "viewport": [
+      320,
+      568
+    ],
+    "dpr": 2,
+    "skyCrop": [
+      20,
+      36,
+      132,
+      84
+    ],
+    "changedPixelsByTime": [
+      0,
+      20,
+      20,
+      20,
+      20,
+      0
+    ]
+  },
+  "checks": "All differences stayed inside the sky crops. Reduced-motion captures at 0 and 35.5 s were identical on both devices. No page errors. At compact desktop one passing moment is near the plane; on the narrow phone the trail is deliberately faint and small. Finite snapshots do not establish separation from every actor at every time.",
+  "decision": "accepted",
+  "reviewedBy": "LLM"
+}
