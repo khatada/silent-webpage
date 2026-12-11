@@ -15,7 +15,10 @@ const disposeFullscreen = setupFullscreen(dialog, opener);
 const volume = document.querySelector<HTMLInputElement>('#volume')!;
 const motion = document.querySelector<HTMLInputElement>('#reduce-motion')!;
 const motionDescription = document.querySelector<HTMLElement>('#motion-description')!;
+const sceneStatus = document.querySelector<HTMLElement>('#scene-status')!;
 const status = document.querySelector<HTMLParagraphElement>('#status')!;
+const sceneRetry = document.querySelector<HTMLButtonElement>('#scene-retry')!;
+sceneRetry.addEventListener('click', () => window.location.reload());
 const audioStatus = document.querySelector<HTMLParagraphElement>('#audio-status')!;
 const audio = new Soundscape();
 let desiredSound: SoundMode = 'off';
@@ -53,7 +56,7 @@ dialog.addEventListener('click', event => { if (event.target === dialog) {
   const rect = dialog.getBoundingClientRect();
   if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
 } });
-function notify(message: string) { status.textContent = message; status.hidden = false; }
+function notify(message: string) { status.textContent = message; sceneStatus.hidden = false; }
 document.querySelectorAll<HTMLInputElement>('input[name="sound"]').forEach(input => {
   input.addEventListener('change', () => {
     const requestedSound = input.value as SoundMode;
@@ -73,12 +76,17 @@ document.querySelectorAll<HTMLInputElement>('input[name="sound"]').forEach(input
 });
 document.addEventListener('visibilitychange', () => {
   const operation = document.hidden ? audio.suspend() : desiredSound !== 'off' ? audio.resume() : Promise.resolve();
-  void operation.catch(() => notify('音を再開するには、音の風景を選び直してください。'));
+  void operation.catch(() => {
+    if (scene) notify('音を再開するには、音の風景を選び直してください。');
+  });
 });
 void createScene(document.querySelector<HTMLElement>('#scene')!).then(value => {
   scene = value;
   updateMotion();
-  status.hidden = true;
+  sceneStatus.hidden = true;
   document.documentElement.dataset.ready = 'true';
-}).catch(() => notify('夜景を表示できませんでした。ページを再読み込みしてください。'));
+}).catch(() => {
+  notify('夜景を表示できませんでした。');
+  sceneRetry.hidden = false;
+});
 window.addEventListener('pagehide', event => { if (!event.persisted) { scene?.destroy(); audio.destroy(); disposeFullscreen(); } });
