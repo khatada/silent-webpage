@@ -14,3 +14,17 @@
 }
 
 #audio-status:empty { margin: 0; }
+
+.status p { margin: 0; }
+#scene-retry {
+  min-height: 44px;
+  margin-top: 8px;
+  padding: 6px 12px;
+  border: 1px solid #bca5d080;
+  border-radius: 5px;
+  background: #c6a27615;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+#scene-retry:hover { background: #c6a27626; }
