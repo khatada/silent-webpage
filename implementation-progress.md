@@ -10,6 +10,8 @@
 
 - 12月12日12時の回: 近景の住宅窓はすっと灯り、消えるときは余韻を残すようにした。切替時刻・点灯/消灯の輝度・遠景ビル・素材・音・要求事項は維持。[補正後画像の確認記録](art-reviews/2026-12-12-window-afterglow/review.json)。PRのCI・マージ・公開はGitHubを参照。
 
+- 手動依頼: [東京夜景の設計書](docs/tokyo-after-hours-design.md)を既存コンテンツの基準として記録し、別作品として[月明かりの港町](docs/harbor-after-hours.md)を追加。設定で切替でき、東京と共通の無音開始・動き軽減を維持する。必須チェック、PRのブラウザーCI、mainと公開はGitHubを参照。
+
 ## 過去の進行状況（C033時点の記録）
 
 - 現在ブランチ `feat/wide-fine-view`、worktree `/workspace/silent-webpage-glass-bounds`。C033高精細背景表示を実装中。描画source `96878cc7003050bdf3becc01dc8bbc91f1309c4400af3012efd1b31f032da4fc`、logical723×241/resolution2、旧motionScaleで被写体寸法と速度を保持。作業ツリーは未コミット。PR・CI・本変更の公開は未実施。

@@ -1,5 +1,5 @@
 {
-  "sourceSha256": "402c32cd80d96ef9c8af6d04284f620e894d620978286ecdc959fe93d5e81983",
+  "sourceSha256": "47d4a036f7c4eeecb73ec79fba9bfb3f46a8d444100b8a69eb3b3d933b317336",
   "images": [
     {
       "image": "public/art/tokyo-night.png",
@@ -4514,6 +4514,58 @@
       "decision": "accepted",
       "reviewedBy": "LLM",
       "reason": "補正後の狭幅スマホ全景と窓3か所の本番時系列をLLMが実閲覧。奥の街並みに影響せず、手前の窓のすばやい点灯と消灯途中の暖色を識別できるため採用。解像度により小さな窓の差は控えめ。"
+    },
+    {
+      "image": "public/art/harbor-background.png",
+      "report": "public/art/harbor-background.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後の背景を実閲覧。月・灯台・対岸・水面・岸壁が異なる奥行きを保ち、中央の縦切りでも港だと分かる。水面には小舟の通過帯がある。",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "originalSha256": "f3f88d2deaa102fad325dafd9e49927701ea1dd9e2a298e95671eab225777e61",
+        "prompt": "Create the ORIGINAL game background raster asset for HARBOR AFTER HOURS, a calm fullscreen interactive fine pixel-art scene. Pixel art on hard crisp and uniform 2×2 physical pixel clusters throughout; no blur, gradients or antialias. WIDE LANDSCAPE roughly 3:2. Seen from a low dark Japanese stone pier looking across a quiet sheltered harbor toward a distant small coastal town at deep midnight. Serene navy and charcoal-teal, restrained warm ochre cottage windows. Art-directed horizontal bands: top 30% calm darker teal/navy sky with few small stars, a pale moon near x=53%,y=20%; far shore and terraced silhouettes/distant village occupy y=34–51%, one slender pale lighthouse near x=45% and warm cottages to its right around x=56%, far shore entirely above y=52%; from y=53% to 86% is flat dark open water with strictly horizontal short broken gold/teal reflections of the shore; reserve a safe clear continuous unoccupied band of calm dark open water across nearly the full width around y=66–75% for a superimposed small passing boat sprite, absolutely no drawn fishing boat, ferry, dock posts or rocks in that band; near edge of pier at bottom (y=87–100%), a short metal bollard and cold-weather coastal detail may frame the sides. Ensure moon, lighthouse, warm nearby windows and glowing reflections all read in the central 36% of the canvas as this will also be cropped to a narrow phone. Calm cinematic ambience; distinct rectilinear pixel clusters with detailed but not noisy geometry; richly composed from edge to edge, strong atmospheric depth. No typography, no logo, no frame, no UI, no people, no boats. Output a single coherent landscape canvas, not a layout mockup."
+      }
+    },
+    {
+      "image": "public/art/harbor-boat.png",
+      "report": "public/art/harbor-boat.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "透過した補正後の小舟を実閲覧。低い船体と船室の小さな灯りが残り、本番合成でも周囲を遮る矩形が出ない。",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "originalSha256": "7acaace566380152bb86f7306725d10ab10aa285839e1a3eec4494f674737996",
+        "prompt": "An isolated transparent-background pixel-art SPRITE asset for a quiet Japanese harbor at midnight, a single modest small Japanese fishing/trawler boat with a low navy hull and a tiny cabin, profile facing precisely right. Include maybe two single-pixel warm amber cabin lights and a dim pale stroke on the silhouette to read against dark water. Low dark teal and indigo, hard crisp consistent 4×4 or 6×6 pixel clusters, no soft lighting, side-on view like viewed from a pier across water, no perspective head-on, not cute, no bright colors, no people, no fishing poles, no giant mast, no wake or water or reflection, no cast shadow, no other elements, no design labels. Long low silhouette, sprite spans most of the width of its canvas, so its silhouette is still clear when rendered 36–66 pixels wide. Exactly one vessel on transparent PNG."
+      }
+    },
+    {
+      "image": "art-reviews/2026-12-12-harbor/pc-full-corrected.png",
+      "report": "art-reviews/2026-12-12-harbor/pc-full-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後PC全景を実閲覧。空・灯台・家々・水面・岸壁が分かれ、舟が浮かぶ暗い帯を保つ。狭幅・横向き・ワイドを含めて構図確認。"
+    },
+    {
+      "image": "art-reviews/2026-12-12-harbor/pc-motion-corrected.png",
+      "report": "art-reviews/2026-12-12-harbor/pc-motion-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後PC時系列を実閲覧。小舟が左から右へ進んで消え、対岸の反射は短い帯として不揃いに変わる。静かな色調を保つ。"
+    },
+    {
+      "image": "art-reviews/2026-12-12-harbor/phone-full-corrected.png",
+      "report": "art-reviews/2026-12-12-harbor/phone-full-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後320px幅・DPR2の全景を実閲覧。月・灯台・暖色の家・舟を同時に識別できる。岸壁は画面外だが、縦構図で水面の余白を保つ。"
+    },
+    {
+      "image": "art-reviews/2026-12-12-harbor/phone-motion-corrected.png",
+      "report": "art-reviews/2026-12-12-harbor/phone-motion-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後320px幅・DPR2の時系列を実閲覧。舟と灯りの変化は局所に収まり、余白と静けさを保つ。動き軽減設定中は実画面の画素が変わらないことも比較。"
     }
   ]
 }

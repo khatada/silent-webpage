@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-12-harbor/phone-motion.png",
+    "width": 640,
+    "height": 856,
+    "sha256": "4fd34005974b671ad87c7a1775c555aca2f820d6d7461dca7678779279c6e997"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-12-harbor/phone-motion-corrected.png",
+    "width": 640,
+    "height": 856,
+    "sha256": "b0eb99cfb87d7bb085095a10f424428e4b39c97f998dab768ecf19b8b1517bac"
+  },
+  "grid": {
+    "cellSize": 2,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 2
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}
