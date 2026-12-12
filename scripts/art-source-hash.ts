@@ -15,6 +15,7 @@ export async function artSourceHash(): Promise<string> {
     }
   }
   await visit('src/scene.ts');
+  await visit('src/harbor-scene.ts');
   const hash = createHash('sha256');
   for (const [path, source] of [...sources].sort(([a], [b]) => a.localeCompare(b))) {
     hash.update(posix.normalize(relative(process.cwd(), path))).update('\0').update(source).update('\0');

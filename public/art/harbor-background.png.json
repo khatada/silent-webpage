@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-12-harbor/harbor-original.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f3f88d2deaa102fad325dafd9e49927701ea1dd9e2a298e95671eab225777e61"
+  },
+  "output": {
+    "path": "public/art/harbor-background.png",
+    "width": 384,
+    "height": 256,
+    "sha256": "37f3d56d86bf28e5ed6a2ad8024e8c2b5a990ab4e52683fa5904c850e4f67138"
+  },
+  "grid": {
+    "cellSize": 4,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 1
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

@@ -4,8 +4,9 @@ import { parseArgs } from 'node:util';
 import { chromium } from '@playwright/test';
 import { artSourceHash } from './art-source-hash';
 
-const { values } = parseArgs({ options: { output: { type: 'string' } } });
+const { values } = parseArgs({ options: { output: { type: 'string' }, scene: { type: 'string', default: 'tokyo' } } });
 if (!values.output) throw new Error('Provide a new directory with --output art-reviews/<name>. Serve preview on port 4173 first.');
+if (values.scene !== 'tokyo' && values.scene !== 'harbor') throw new Error('--scene must be tokyo or harbor.');
 // Capture the exact current build; verify is run after the LLM records adoption.
 execFileSync('npm', ['run', 'build'], { stdio: 'inherit' });
 await mkdir(values.output, { recursive: false });
@@ -25,8 +26,9 @@ try {
     const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: dpr, reducedMotion: 'reduce' });
     const errors: string[] = [];
     page.on('pageerror', error => errors.push(error.message));
-    await page.goto('http://127.0.0.1:4173/silent-webpage/');
+    await page.goto(`http://127.0.0.1:4173/silent-webpage/?scene=${values.scene}`);
     await page.waitForSelector('html[data-ready="true"]', { state: 'attached' });
+    await page.waitForSelector(`#scene[data-active-scene=${values.scene}]`, { state: 'attached' });
     await page.addStyleTag({ content: '.settings-open{visibility:hidden!important}' });
     const input = `${values.output}/${name}-source.png`;
     const output = `${values.output}/${name}-corrected.png`;
@@ -38,5 +40,5 @@ try {
   }
 } finally { await browser.close(); }
 if (sourceSha256 !== await artSourceHash()) throw new Error('Source changed during capture; discard these captures.');
-await writeFile(`${values.output}/capture.json`, JSON.stringify({ sourceSha256, adoption: 'PENDING_LLM_VISUAL_REVIEW' }, null, 2) + '\n');
+await writeFile(`${values.output}/capture.json`, JSON.stringify({ sourceSha256, scene: values.scene, adoption: 'PENDING_LLM_VISUAL_REVIEW' }, null, 2) + '\n');
 console.log('Open each corrected PNG with an image viewer, then record the LLM adoption decision. No image was automatically accepted.');

@@ -18,8 +18,15 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 7h16M4 17h16"/><path d="M9 4v6m6 4v6" stroke-width="3"/></svg>
     </button>
     <dialog id="settings" aria-labelledby="settings-title">
-      <header><div><span class="eyebrow">TOKYO AFTER HOURS</span><h1 id="settings-title">夜の過ごしかた</h1></div><button id="settings-close" class="close" aria-label="設定を閉じる">×</button></header>
+      <header><div><span class="eyebrow">SILENT PAGES</span><h1 id="settings-title">夜の過ごしかた</h1></div><button id="settings-close" class="close" aria-label="設定を閉じる">×</button></header>
       <p class="intro">灯りを眺めて、ひと息。</p>
+      <fieldset class="scene-choice"><legend>眺める風景</legend>
+        <div class="scene-options">
+          <button type="button" data-scene-choice="tokyo" aria-pressed="true">東京の屋上</button>
+          <button type="button" data-scene-choice="harbor" aria-pressed="false">月明かりの港町</button>
+        </div>
+        <p id="scene-choice-status" class="setting-status" role="status" aria-atomic="true"></p>
+      </fieldset>
       <fieldset><legend>音の風景</legend><div class="sound-options">
         <label><input type="radio" name="sound" value="off" checked /><span>無音</span></label>
         <label><input type="radio" name="sound" value="city" /><span>街の音</span></label>
@@ -28,7 +35,7 @@
       <label class="volume-label" for="volume">音量 <output id="volume-value">35%</output></label>
       <input id="volume" type="range" min="0" max="100" value="35" aria-label="音量" />
       <div class="divider"></div>
-      <label class="motion-label" for="reduce-motion"><span>動きを減らす<small id="motion-description">星や雲、街の動きを静かにします</small></span><input id="reduce-motion" type="checkbox" /></label>
+      <label class="motion-label" for="reduce-motion"><span>動きを減らす<small id="motion-description">風景の動きを静かにします</small></span><input id="reduce-motion" type="checkbox" /></label>
       <section id="fullscreen-setting" class="fullscreen-setting" hidden>
         <button id="fullscreen-toggle" type="button" aria-pressed="false">全画面で眺める</button>
         <p id="fullscreen-status" class="setting-status" role="status" hidden></p>

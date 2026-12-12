@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-12-harbor/boat-original.png",
+    "width": 2172,
+    "height": 724,
+    "sha256": "7acaace566380152bb86f7306725d10ab10aa285839e1a3eec4494f674737996"
+  },
+  "output": {
+    "path": "public/art/harbor-boat.png",
+    "width": 49,
+    "height": 16,
+    "sha256": "2a90e95fb76ebc15f3fe53a5dae15bc7bf97552c7757e2ca398aec4aff45e4cb"
+  },
+  "grid": {
+    "cellSize": 44,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 1
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

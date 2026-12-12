@@ -1,0 +1,68 @@
+{
+  "sourceSha256": "47d4a036f7c4eeecb73ec79fba9bfb3f46a8d444100b8a69eb3b3d933b317336",
+  "baseline": "9184cb07bb3350278965e04fa272b02fdda7fafb",
+  "method": "Actual Vite production canvas in Chromium with shared virtual RAF steps up to 50 ms. Motion sheets show water strips from 0.1, 6, 12 and 20 seconds, unscaled and laid out from top to bottom. Reviewed corrected sheets and full frames. Retained original imagegen PNGs outside public/.",
+  "viewports": {
+    "pc": [
+      800,
+      600,
+      1
+    ],
+    "phone": [
+      320,
+      568,
+      2
+    ],
+    "wide": [
+      1440,
+      810,
+      1
+    ],
+    "landscape": [
+      844,
+      390,
+      2
+    ]
+  },
+  "checks": {
+    "tokyoBaselineInitialCanvasIdentical": [
+      "pc",
+      "phone"
+    ],
+    "harborPausedCanvasIdentical": [
+      "pc",
+      "phone"
+    ],
+    "artReview": [
+      {
+        "image": "art-reviews/2026-12-12-harbor/pc-full-corrected.png",
+        "report": "art-reviews/2026-12-12-harbor/pc-full-corrected.png.json",
+        "decision": "accepted",
+        "reviewedBy": "LLM",
+        "reason": "補正後PC全景を実閲覧。空・灯台・家々・水面・岸壁が分かれ、舟が浮かぶ暗い帯を保つ。狭幅・横向き・ワイドを含めて構図確認。"
+      },
+      {
+        "image": "art-reviews/2026-12-12-harbor/pc-motion-corrected.png",
+        "report": "art-reviews/2026-12-12-harbor/pc-motion-corrected.png.json",
+        "decision": "accepted",
+        "reviewedBy": "LLM",
+        "reason": "補正後PC時系列を実閲覧。小舟が左から右へ進んで消え、対岸の反射は短い帯として不揃いに変わる。静かな色調を保つ。"
+      },
+      {
+        "image": "art-reviews/2026-12-12-harbor/phone-full-corrected.png",
+        "report": "art-reviews/2026-12-12-harbor/phone-full-corrected.png.json",
+        "decision": "accepted",
+        "reviewedBy": "LLM",
+        "reason": "補正後320px幅・DPR2の全景を実閲覧。月・灯台・暖色の家・舟を同時に識別できる。岸壁は画面外だが、縦構図で水面の余白を保つ。"
+      },
+      {
+        "image": "art-reviews/2026-12-12-harbor/phone-motion-corrected.png",
+        "report": "art-reviews/2026-12-12-harbor/phone-motion-corrected.png.json",
+        "decision": "accepted",
+        "reviewedBy": "LLM",
+        "reason": "補正後320px幅・DPR2の時系列を実閲覧。舟と灯りの変化は局所に収まり、余白と静けさを保つ。動き軽減設定中は実画面の画素が変わらないことも比較。"
+      }
+    ],
+    "wideAndLandscapeReviewedLocally": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-12-harbor/phone-full.png",
+    "width": 640,
+    "height": 1136,
+    "sha256": "2aa0f1af1db08f6e1769256a530d0c7efb932c65185975e6d235714f710cbf60"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-12-harbor/phone-full-corrected.png",
+    "width": 640,
+    "height": 1136,
+    "sha256": "cd421ddac270a24fc396a1cf004d03c28db2db910ab52006a4e046ead3dfce10"
+  },
+  "grid": {
+    "cellSize": 2,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 2
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}
