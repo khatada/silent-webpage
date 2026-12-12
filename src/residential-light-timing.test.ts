@@ -21,11 +21,24 @@ describe('varied residential room lights', () => {
       for (const { start, period, fade } of cycles) {
         expect(period).toBeGreaterThanOrEqual(6);
         expect(period).toBeLessThanOrEqual(10);
-        expect(fade).toBeGreaterThanOrEqual(0.65);
-        expect(fade).toBeLessThanOrEqual(1.15);
         const before = residentialLightBrightness(start - 0.0001, index, composition);
         const at = residentialLightBrightness(start, index, composition);
         expect(Math.abs(at - before)).toBeLessThan(0.000001);
+        // At the same elapsed time the switch-on is complete, but the
+        // switched-off room still has a visible fading light.
+        const after400ms = residentialLightBrightness(start + 0.4, index, composition);
+        const after1700ms = residentialLightBrightness(start + 1.7, index, composition);
+        if (at === 0) {
+          expect(fade).toBeGreaterThanOrEqual(0.22);
+          expect(fade).toBeLessThanOrEqual(0.38);
+          expect(after400ms).toBe(1);
+        } else {
+          expect(fade).toBeGreaterThanOrEqual(1.2);
+          expect(fade).toBeLessThanOrEqual(1.65);
+          expect(after400ms).toBeGreaterThan(0.7);
+          expect(after400ms).toBeLessThan(1);
+        }
+        expect(after1700ms).toBe(1 - at);
       }
     }
   });
