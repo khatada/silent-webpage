@@ -1,0 +1,194 @@
+{
+  "sourceSha256": "402c32cd80d96ef9c8af6d04284f620e894d620978286ecdc959fe93d5e81983",
+  "baseline": "fd49cf7b69c19fe56826f5b2976210c814f4a76e",
+  "method": "Both Vite production previews rendered with Chromium. Browser RAF stepped by up to 50 ms. Sheets crop unscaled physical pixels from rendered scenes. Each row shows one window across matching virtual timestamps; old/new rows alternate. Separate full frames were inspected on both viewports.",
+  "samplesMs": [
+    100,
+    1000,
+    1400,
+    1800,
+    2200,
+    2600,
+    3000,
+    3400,
+    5000
+  ],
+  "viewports": {
+    "desktop": {
+      "sizeCSS": [
+        800,
+        600
+      ],
+      "dpr": 1,
+      "windowCrops": [
+        [
+          156,
+          382,
+          220,
+          430
+        ],
+        [
+          447,
+          334,
+          511,
+          382
+        ],
+        [
+          696,
+          344,
+          760,
+          392
+        ]
+      ],
+      "differenceBounds": [
+        null,
+        [
+          180,
+          359,
+          687,
+          411
+        ],
+        [
+          180,
+          350,
+          770,
+          411
+        ],
+        [
+          180,
+          350,
+          770,
+          411
+        ],
+        [
+          468,
+          350,
+          770,
+          382
+        ],
+        [
+          505,
+          376,
+          512,
+          381
+        ],
+        [
+          505,
+          361,
+          715,
+          381
+        ],
+        [
+          712,
+          361,
+          715,
+          366
+        ],
+        null
+      ],
+      "changedPixels": [
+        0,
+        265,
+        307,
+        262,
+        77,
+        35,
+        50,
+        15,
+        0
+      ],
+      "reducedMotionIdentical": true
+    },
+    "mobile": {
+      "sizeCSS": [
+        320,
+        568
+      ],
+      "dpr": 2,
+      "windowCrops": [
+        [
+          270,
+          612,
+          334,
+          660
+        ],
+        [
+          286,
+          708,
+          350,
+          756
+        ],
+        [
+          406,
+          618,
+          470,
+          666
+        ]
+      ],
+      "differenceBounds": [
+        null,
+        [
+          78,
+          624,
+          550,
+          746
+        ],
+        [
+          78,
+          624,
+          550,
+          746
+        ],
+        [
+          294,
+          634,
+          350,
+          746
+        ],
+        [
+          294,
+          634,
+          302,
+          640
+        ],
+        [
+          428,
+          640,
+          436,
+          644
+        ],
+        [
+          144,
+          640,
+          436,
+          754
+        ],
+        [
+          144,
+          640,
+          436,
+          754
+        ],
+        null
+      ],
+      "changedPixels": [
+        0,
+        504,
+        552,
+        424,
+        48,
+        32,
+        116,
+        116,
+        0
+      ],
+      "reducedMotionIdentical": true
+    }
+  },
+  "decision": "accepted",
+  "reviewedBy": "LLM",
+  "visualNotes": {
+    "desktop": "補正後のPC全景と窓3か所の本番時系列をLLMが実閲覧。住人のいる窓が消える途中で暖色を保ち、別の窓がすっと灯る。枠・植栽は保たれ空や屋上の構図を崩さないため採用。",
+    "mobile": "補正後の狭幅スマホ全景と窓3か所の本番時系列をLLMが実閲覧。奥の街並みに影響せず、手前の窓のすばやい点灯と消灯途中の暖色を識別できるため採用。解像度により小さな窓の差は控えめ。"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "input": {
+    "path": "art-reviews/2026-12-12-window-afterglow/desktop.png",
+    "width": 576,
+    "height": 288,
+    "sha256": "0e949e13da242e510baa69d1da9c38cf3d31d14493c454ca6f86e84c2b1f9641"
+  },
+  "output": {
+    "path": "art-reviews/2026-12-12-window-afterglow/desktop-corrected.png",
+    "width": 576,
+    "height": 288,
+    "sha256": "b6d887a7426c8406456a09be65ce75005a9a8d02253b70d7358e7aedfed58445"
+  },
+  "grid": {
+    "cellSize": 1,
+    "offsetX": 0,
+    "offsetY": 0,
+    "outputScale": 1
+  },
+  "method": "Dominant original RGBA per declared cell; center-distance tie break; integer nearest-neighbor expansion.",
+  "edges": "Partial edge cells cropped.",
+  "limitations": "Uniform grid only; no automatic grid inference or local warp repair.",
+  "adoption": "PENDING_LLM_VISUAL_REVIEW: correction never automatically approves an image."
+}

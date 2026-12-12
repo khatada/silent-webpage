@@ -8,19 +8,24 @@ const eventStart = (event: number, index: number, composition: number) =>
   firstChange(index, composition) + event * eventSpacing
     + (event === 0 ? 0 : eventRandom(index, composition, event, 21) * eventJitter);
 
-/** Each nearby home alternates independently, with a different interval and fade on every change. */
+const startsLit = (index: number, composition: number) =>
+  eventRandom(index, composition, 0, 23) >= 0.45;
+
+/** A light coming on reads as a switch; a light going out lingers softly. */
 export function residentialLightCycle(index: number, composition: number, event = 0) {
   const start = eventStart(event, index, composition);
+  const turningOn = startsLit(index, composition) !== (event % 2 === 0);
+  const variation = eventRandom(index, composition, event, 22);
   return {
     start,
     period: eventStart(event + 1, index, composition) - start,
-    fade: 0.65 + eventRandom(index, composition, event, 22) * 0.5,
+    fade: turningOn ? 0.22 + variation * 0.16 : 1.2 + variation * 0.45,
   };
 }
 
 /** Stable timestamp-based light level: pauses, frame rate and resize never redraw the schedule. */
 export function residentialLightBrightness(seconds: number, index: number, composition: number): number {
-  const initial = eventRandom(index, composition, 0, 23) >= 0.45 ? 1 : 0;
+  const initial = startsLit(index, composition) ? 1 : 0;
   const first = firstChange(index, composition);
   if (!Number.isFinite(seconds) || seconds <= first) return initial;
   let event = Math.floor((seconds - first) / eventSpacing);

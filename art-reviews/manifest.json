@@ -1,5 +1,5 @@
 {
-  "sourceSha256": "252b2b22b05d769d5f4d849816fbeca4b646c385f091586159a64f864c6317e9",
+  "sourceSha256": "402c32cd80d96ef9c8af6d04284f620e894d620978286ecdc959fe93d5e81983",
   "images": [
     {
       "image": "public/art/tokyo-night.png",
@@ -4500,6 +4500,20 @@
         "decision": "accepted",
         "reviewedBy": "LLM",
         "reason": "LLMが補正後のスマホ全景と旧版/新版の空の比較6時点を実閲覧。狭幅で軌跡は小さいが同じ位置帯で2回目の登場と消失を確認。鳥や街の灯りを妨げず、2物理pxの格子を保つため採用。"
-      }
+      },
+    {
+      "image": "art-reviews/2026-12-12-window-afterglow/desktop-corrected.png",
+      "report": "art-reviews/2026-12-12-window-afterglow/desktop-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後のPC全景と窓3か所の本番時系列をLLMが実閲覧。住人のいる窓が消える途中で暖色を保ち、別の窓がすっと灯る。枠・植栽は保たれ空や屋上の構図を崩さないため採用。"
+    },
+    {
+      "image": "art-reviews/2026-12-12-window-afterglow/mobile-corrected.png",
+      "report": "art-reviews/2026-12-12-window-afterglow/mobile-corrected.png.json",
+      "decision": "accepted",
+      "reviewedBy": "LLM",
+      "reason": "補正後の狭幅スマホ全景と窓3か所の本番時系列をLLMが実閲覧。奥の街並みに影響せず、手前の窓のすばやい点灯と消灯途中の暖色を識別できるため採用。解像度により小さな窓の差は控えめ。"
+    }
   ]
 }

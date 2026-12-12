@@ -8,6 +8,8 @@
 - 12月12日0時の回: 夜景の演出を優先し、流れ星の2回目以降の間隔と明るさに幅を持たせた。初回の見つけやすさと、静かな不在時間は維持する。既存の生成素材・経路・音・要求事項は変更していない。
 - 合成画像と検証方法は [流れ星のレビュー記録](art-reviews/2026-12-12-meteor-recurrence/review.json) を参照。GitHubでPRのCI・マージ・Pages公開を確認する。
 
+- 12月12日12時の回: 近景の住宅窓はすっと灯り、消えるときは余韻を残すようにした。切替時刻・点灯/消灯の輝度・遠景ビル・素材・音・要求事項は維持。[補正後画像の確認記録](art-reviews/2026-12-12-window-afterglow/review.json)。PRのCI・マージ・公開はGitHubを参照。
+
 ## 過去の進行状況（C033時点の記録）
 
 - 現在ブランチ `feat/wide-fine-view`、worktree `/workspace/silent-webpage-glass-bounds`。C033高精細背景表示を実装中。描画source `96878cc7003050bdf3becc01dc8bbc91f1309c4400af3012efd1b31f032da4fc`、logical723×241/resolution2、旧motionScaleで被写体寸法と速度を保持。作業ツリーは未コミット。PR・CI・本変更の公開は未実施。
